@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gerador de Senhas Seguras</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <header class="header">
+            <h1><i class="fas fa-lock"></i> Gerador de Senhas Seguras</h1>
+            <p class="subtitle">Gere senhas fortes e criptograficamente seguras para proteger suas contas</p>
+        </header>
+
+        <main class="main-content">
+            <div class="password-generator">
+                <div class="input-group">
+                    <label for="password-length">Comprimento da Senha:</label>
+                    <div class="range-container">
+                        <input type="range" id="password-length" min="8" max="32" value="16">
+                        <span id="length-value">16</span>
+                    </div>
+                </div>
+
+                <div class="password-display">
+                    <input type="text" id="password" readonly placeholder="Sua senha aparecerá aqui...">
+                    <button id="copy-btn" class="btn-icon" title="Copiar senha">
+                        <i class="far fa-copy"></i>
+                    </button>
+                    <button id="generate-btn" class="btn-generate">
+                        <i class="fas fa-key"></i> Gerar Nova Senha
+                    </button>
+                </div>
+
+                <div class="password-strength">
+                    <h3><i class="fas fa-shield-alt"></i> Força da Senha:</h3>
+                    <div class="strength-meter">
+                        <div class="strength-bar"></div>
+                    </div>
+                    <p class="strength-text">Média</p>
+                </div>
+
+                <div class="options">
+                    <h3><i class="fas fa-sliders-h"></i> Opções de Caracteres:</h3>
+                    <div class="checkbox-group">
+                        <label class="checkbox-label">
+                            <input type="checkbox" id="uppercase" checked> Letras Maiúsculas (A-Z)
+                        </label>
+                        <label class="checkbox-label">
+                            <input type="checkbox" id="lowercase" checked> Letras Minúsculas (a-z)
+                        </label>
+                        <label class="checkbox-label">
+                            <input type="checkbox" id="numbers" checked> Números (0-9)
+                        </label>
+                        <label class="checkbox-label">
+                            <input type="checkbox" id="symbols" checked> Símbolos (!@#$%...)
+                        </label>
+                    </div>
+                </div>
+
+                <div class="actions">
+                    <button id="secure-generate-btn" class="btn-primary">
+                        <i class="fas fa-lock"></i> Gerar Senha Segura
+                    </button>
+                    <button id="simple-generate-btn" class="btn-secondary">
+                        <i class="fas fa-bolt"></i> Gerar Senha Rápida
+                    </button>
+                </div>
+            </div>
+
+            <div class="tips">
+                <h3><i class="fas fa-lightbulb"></i> Dicas de Segurança:</h3>
+                <ul>
+                    <li><i class="fas fa-check-circle"></i> Use senhas com pelo menos 12 caracteres</li>
+                    <li><i class="fas fa-check-circle"></i> Combine letras, números e símbolos</li>
+                    <li><i class="fas fa-check-circle"></i> Não reutilize senhas em diferentes serviços</li>
+                    <li><i class="fas fa-check-circle"></i> Use um gerenciador de senhas para armazená-las com segurança</li>
+                </ul>
+            </div>
+        </main>
+
+    </div>
+
+    <div class="notification" id="notification">
+
+    <script src="script.js"></script>
+</body>
+</html>
